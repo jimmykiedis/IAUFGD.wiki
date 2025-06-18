@@ -25,6 +25,7 @@ Poda Alpha-Beta para otimizar a performance
 Função heurística para avaliar o valor dos estados do tabuleiro
 
 🗺️ Estrutura da Wiki
+
 [Visão Geral do Projeto](https://github.com/jimmykiedis/IAUFGD/wiki/_new#)
 
 [Como Executar o Jogo](https://github.com/jimmykiedis/IAUFGD/wiki/_new#)
